@@ -22,15 +22,22 @@ export default function Header({ onNavClick }: HeaderProps) {
     { label: "Contact", id: "contact" },
   ];
 
-  const handleNavClick = (id: string) => {
-    onNavClick?.(id);
-    setIsOpen(false);
-    // Smooth scroll to section
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
+const handleNavClick = (id: string) => {
+  onNavClick?.(id);
+  setIsOpen(false);
+
+  // 1. 特殊处理 Contact：跳转到邮件
+  if (id === "contact") {
+    window.location.href = "mailto:example@yourstudio.com"; 
+    return; // 处理完邮件后直接返回，不再执行下面的滚动逻辑
+  }
+
+  // 2. 原有的平滑滚动逻辑
+  const element = document.getElementById(id);
+  if (element) {
+    element.scrollIntoView({ behavior: "smooth" });
+  }
+};
 
   return (
     <header className="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-md z-50 border-b border-gray-200">

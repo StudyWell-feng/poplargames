@@ -33,7 +33,7 @@ export default function TermsOfUse() {
         <div className="prose prose-lg max-w-none">
           {/* Introduction */}
           <p className="text-gray-700 leading-relaxed mb-6">
-            Thank you for visiting our website or using our app. This website is owned and operated by us. By accessing and/or using this website and apps and related services, you agree to these Terms and Conditions, which include our <a href="/privacy-policy" className="text-blue-600 hover:text-blue-800 underline">privacy policy</a>. You should review our Privacy Policy and these Terms carefully and immediately cease using our website if you do not agree to these Terms. In these Terms, 'us', 'we' and 'our' means apps made our team and our related bodies corporate.
+            Thank you for visiting our website or using our app. This website is owned and operated by us. By accessing and/or using this website and apps and related services, you agree to these Terms and Conditions, which include our <a href="/privacy-policy" className="text-blue-600 hover:text-blue-800 ">Privacy Policy</a>. You should review our Privacy Policy and these Terms carefully and immediately cease using our website if you do not agree to these Terms. In these Terms, 'us', 'we' and 'our' means apps made our team and our related bodies corporate.
           </p>
 
           {/* Consent */}
@@ -91,7 +91,7 @@ export default function TermsOfUse() {
           {/* Contact Us */}
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">How to Contact Us</h2>
           <p className="text-gray-700 leading-relaxed mb-6">
-            If you have any questions about these Terms, please contact us as follows at: <a href="mailto:support@cedargames.com" className="text-blue-600 hover:text-blue-800 underline">support@cedargames.com</a>
+            If you have any questions about these Terms, please contact us as follows at: <a href="mailto:idailyapps4fun@joyplaytec.com" className="text-blue-600 hover:text-blue-800 underline">idailyapps4fun@joyplaytec.com</a>
           </p>
         </div>
 

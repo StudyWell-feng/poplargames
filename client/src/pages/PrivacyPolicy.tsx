@@ -35,15 +35,15 @@ export default function PrivacyPolicy() {
           <p className="text-gray-600 italic mb-8">(Last update March 28, 2024)</p>
 
           <p className="leading-relaxed mb-6">
-            We at Poplar Games Inc have created this Privacy Policy to describe how information is collected, used, and disclosed when you visit or use a Poplar Games Inc Offering. By accessing and/or using any Poplar Games Inc Offering, you are accepting the practices described in this Privacy Policy. If you reside in the European Economic Area ("EEA"), United Kingdom ("UK") or Brazil the <a href="/privacy-policy" className="text-blue-600 hover:text-blue-800 underline">【SECTION FOR USERS RESIDING IN THE EEA, UK AND BRAZIL】</a>applies to you and has specific rules on consent and details of our EU representative, as required by EEA, UK and Brazilian data protection requirements.
+            We at Poplar Games Inc have created this Privacy Policy to describe how information is collected, used, and disclosed when you visit or use a Poplar Games Inc Offering. By accessing and/or using any Poplar Games Inc Offering, you are accepting the practices described in this Privacy Policy. If you reside in the European Economic Area ("EEA"), United Kingdom ("UK") or Brazil the <a href="/privacy-policy" className="text-blue-600 hover:text-blue-800 ">SECTION FOR USERS RESIDING IN THE EEA, UK AND BRAZIL</a>applies to you and has specific rules on consent and details of our EU representative, as required by EEA, UK and Brazilian data protection requirements.
           </p>
 
           <p className="leading-relaxed mb-6">
-            You must be at least thirteen (13) years of age, or sixteen (16) years of age if you are located in the EEA, to access or use most Poplar Games Inc Offerings. You must be at least eighteen (18) years of age to access or use Poplar Games Inc Offerings involving social casino-style game play. If you are younger than eighteen (18) (or the age of legal majority where you live): (1) you may not access or use Restricted Offerings, and (2) you may use the Poplar Games Inc Offerings (other than Restricted Offerings) only under the supervision of a parent or legal guardian who agrees to be bound by our Terms of Use. If you are a parent or legal guardian of a user under the age of eighteen (18), you agree to be fully responsible for the acts or omissions of such user in relation to any Poplar Games Inc Offering. For additional policies pertaining to children, please see the section on <a href="/privacy-policy" className="text-blue-600 hover:text-blue-800 underline">【CHILDREN】</a> below.
+            You must be at least thirteen (13) years of age, or sixteen (16) years of age if you are located in the EEA, to access or use most Poplar Games Inc Offerings. You must be at least eighteen (18) years of age to access or use Poplar Games Inc Offerings involving social casino-style game play. If you are younger than eighteen (18) (or the age of legal majority where you live): (1) you may not access or use Restricted Offerings, and (2) you may use the Poplar Games Inc Offerings (other than Restricted Offerings) only under the supervision of a parent or legal guardian who agrees to be bound by our Terms of Use. If you are a parent or legal guardian of a user under the age of eighteen (18), you agree to be fully responsible for the acts or omissions of such user in relation to any Poplar Games Inc Offering. For additional policies pertaining to children, please see the section on <a href="/privacy-policy" className="text-blue-600 hover:text-blue-800">CHILDREN</a> below.
           </p>
 
           <p className="leading-relaxed mb-6">
-            The term "Poplar Games Inc". and/or its Affiliates. The term "Affiliate" means, with respect to any party, any person or entity which controls, is controlled by, or is under common control with, such party. The term "Poplar Games Inc Offering" means the websites of Poplar Games Inc, including <a href="/"className="text-blue-600 hover:text-blue-800 underline">【https://poplargames.app8king.com/】</a> any other sites on which this Privacy Policy is posted, and any other Poplar Games Inc application, service or product licensed, downloaded or otherwise accessed by you through third party sites or sources, including the products and services available through any of the foregoing.
+            The term "Poplar Games Inc". and/or its Affiliates. The term "Affiliate" means, with respect to any party, any person or entity which controls, is controlled by, or is under common control with, such party. The term "Poplar Games Inc Offering" means the websites of Poplar Games Inc, including <a href="/"className="text-blue-600 hover:text-blue-800 ">https://poplargames.app8king.com/</a> any other sites on which this Privacy Policy is posted, and any other Poplar Games Inc application, service or product licensed, downloaded or otherwise accessed by you through third party sites or sources, including the products and services available through any of the foregoing.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">INFORMATION THAT WE MAY COLLECT</h2>
@@ -117,7 +117,7 @@ export default function PrivacyPolicy() {
           </p>
 
           <p className="leading-relaxed mb-4">
-            If our "Tell a friend" feature is available within a particular Poplar Games Inc Offering and you choose to participate in it, your email will be shared with the person to whom you send the Poplar Games Inc Offering using this feature. We may use an IP address to surface the appropriate country-based version of a Poplar Games Inc Offering to a user, or to exercise our ability to restrict access to the site by users who have violated our <a href="/terms-of-use" className="text-blue-600 hover:text-blue-800 underline">Terms of Use</a>.
+            If our "Tell a friend" feature is available within a particular Poplar Games Inc Offering and you choose to participate in it, your email will be shared with the person to whom you send the Poplar Games Inc Offering using this feature. We may use an IP address to surface the appropriate country-based version of a Poplar Games Inc Offering to a user, or to exercise our ability to restrict access to the site by users who have violated our <a href="/terms-of-use" className="text-blue-600 hover:text-blue-800 ">Terms of Use</a>.
           </p>
 
           <p className="leading-relaxed mb-6">
@@ -160,12 +160,12 @@ export default function PrivacyPolicy() {
 
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">Protection of Poplar Games Inc and Others:</h3>
           <p className="leading-relaxed mb-6">
-            We may also disclose your information if there is a violation of the 【<a href="/terms-of-use" className="text-blue-600 hover:text-blue-800 underline">Terms of Use</a>】 or other agreements; if we have a good faith belief that the law requires it; or if needed to protect the rights, property or safety of Poplar Games Inc, our customers or others. This includes exchanging information with entities for fraud detection and protection, and credit risk reduction as well as in response to lawful requests by public authorities, including to meet national security or law enforcement requirements.
+            We may also disclose your information if there is a violation of the <a href="/terms-of-use" className="text-blue-600 hover:text-blue-800 ">Terms of Use</a> or other agreements; if we have a good faith belief that the law requires it; or if needed to protect the rights, property or safety of Poplar Games Inc, our customers or others. This includes exchanging information with entities for fraud detection and protection, and credit risk reduction as well as in response to lawful requests by public authorities, including to meet national security or law enforcement requirements.
           </p>
 
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">California Consumer Privacy Act and Additional Legal Disclosures:</h3>
           <p className="leading-relaxed mb-6">
-            As described above, Poplar Games Inc shares information for the business purposes that are described and allows third parties to access information about your use of the Poplar Games Inc Offerings through cookies and other tracking technologies. To learn about how Google processes your information and what choices you may have, visit their site <a href="/privacy-policy" className="text-blue-600 hover:text-blue-800 underline">here</a>.
+            As described above, Poplar Games Inc shares information for the business purposes that are described and allows third parties to access information about your use of the Poplar Games Inc Offerings through cookies and other tracking technologies. To learn about how Google processes your information and what choices you may have, visit their site <a href="/privacy-policy" className="text-blue-600 hover:text-blue-800 ">here</a>.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">ACCESSING YOUR INFORMATION AND YOUR RIGHTS AND CHOICES</h2>
@@ -191,7 +191,7 @@ export default function PrivacyPolicy() {
           </p>
 
           <p className="leading-relaxed mb-6">
-            At any time, you may opt-out of receiving a newsletter by selecting the "unsubscribe" link at the bottom of any newsletter. We treat each Poplar Games Inc Offering individually, so if you are receiving mailings from more than one Poplar Games Inc Offering, if you want to unsubscribe you must do so with respect to each individually or you can unsubscribe universally by contacting us at Offering" means the websites of Poplar Games Inc, including <a href="/" className="text-blue-600 hover:text-blue-800 underline">https://poplargames.app8king.com/</a> Please note that we reserve the right to send you non-promotional, account or administrative emails even if you opt out of receiving promotional e-newsletters.
+            At any time, you may opt-out of receiving a newsletter by selecting the "unsubscribe" link at the bottom of any newsletter. We treat each Poplar Games Inc Offering individually, so if you are receiving mailings from more than one Poplar Games Inc Offering, if you want to unsubscribe you must do so with respect to each individually or you can unsubscribe universally by contacting us at Offering" means the websites of Poplar Games Inc, including <a href="/" className="text-blue-600 hover:text-blue-800 ">https://poplargames.app8king.com/</a> Please note that we reserve the right to send you non-promotional, account or administrative emails even if you opt out of receiving promotional e-newsletters.
           </p>
 
           <h3 className="text-xl font-bold text-gray-900 mt-6 mb-3">Mobile Advertising:</h3>
@@ -242,11 +242,11 @@ export default function PrivacyPolicy() {
             Poplar Games Inc collects, stores, uses and discloses personal information about you as described above. We do so:
           </p>
           <ul className="list-disc list-inside space-y-2 mb-6 ml-2">
-            <li>to provide you with the service you request, pursuant to our 【<a href="/terms-of-use" className="text-blue-600 hover:text-blue-800 underline">Terms of Use</a>】;</li>
+            <li>to provide you with the service you request, pursuant to our <a href="/terms-of-use" className="text-blue-600 hover:text-blue-800 ">Terms of Use</a>;</li>
             <li>based on our legitimate business interest, and subject to your right of objection, to: (i) improve our services and your gaming experience, (ii) ensure the security of our games, (iii) send you newsletters with the latest information on our products and company as well as other advertising for our products, (iv) conclude corporate transactions (e.g., corporate restructuring, sale or assignment of assets, merger);</li>
             <li>subject to your explicit consent, share data about you for ad personalization and measurement by our partners. We will present you with a consent form when you access our offerings.</li>
             <li>to comply with our legal obligations, any court order or binding decision;</li>
-            <li>to protect our rights and property, enforce our 【<a href="/terms-of-use" className="text-blue-600 hover:text-blue-800 underline">Terms of Use</a>】and legal notices and for the establishment, exercise and defense of legal claims; and</li>
+            <li>to protect our rights and property, enforce our <a href="/terms-of-use" className="text-blue-600 hover:text-blue-800 ">Terms of Use</a>and legal notices and for the establishment, exercise and defense of legal claims; and</li>
             <li>for purposes unrelated to those described in this Privacy Policy by first notifying you and, where required, offering you a choice as to whether or not we may use your personal information in this different manner.</li>
           </ul>
 
@@ -299,7 +299,7 @@ export default function PrivacyPolicy() {
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">RETENTION OF INFORMATION (EEA, UK AND BRAZILIAN USERS)</h2>
           <p className="leading-relaxed mb-6">
-            Poplar Games Inc may retain copies of your information for so long as reasonably necessary for the purposes set out above, in accordance with applicable laws or delete it earlier (either in whole or in part) if Poplar Games Inc determines, in its sole discretion, that the same constitutes a violation of Poplar Games Inc's 【<a href="/terms-of-use" className="text-blue-600 hover:text-blue-800 underline">Terms of Use</a>】, this Privacy Policy, or for any or no reason.
+            Poplar Games Inc may retain copies of your information for so long as reasonably necessary for the purposes set out above, in accordance with applicable laws or delete it earlier (either in whole or in part) if Poplar Games Inc determines, in its sole discretion, that the same constitutes a violation of Poplar Games Inc's <a href="/terms-of-use" className="text-blue-600 hover:text-blue-800 ">Terms of Use</a>, this Privacy Policy, or for any or no reason.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-8 mb-4">ADDITIONAL QUESTIONS</h2>

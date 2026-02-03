@@ -23,7 +23,7 @@ export default function HeroSection({ onScrollClick }: HeroSectionProps) {
 />
 
       {/* Overlay Gradient */}
-      <div className="absolute inset-0 bg-gradient-to-b from-blue-400/20 to-blue-600/40"></div>
+      <div className="absolute inset-0 bg-gradient-to-b "></div>
 
       {/* Content */}
       <div className="relative h-full flex flex-col items-center justify-center text-center px-4">
